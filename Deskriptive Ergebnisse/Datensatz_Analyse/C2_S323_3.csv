@@ -1,0 +1,227 @@
+﻿Event ID;TS-start;TS-end;TS-segment;ES-start;ES-end;ILU - Code;ILU;SP - Code;SP;ELU - Code;ELU;SM - Code;SM
+1;00:00:00;00:00:10;1;00:00:08;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:00:10;00:00:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:00:20;00:00:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:00:30;00:00:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:00:40;00:00:50;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:00:50;00:01:00;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:01:00;00:01:10;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:01:10;00:01:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:01:20;00:01:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:01:30;00:01:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:01:40;00:01:50;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:01:50;00:02:00;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+1;00:02:00;00:02:10;2;;00:02:10;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+2;00:02:10;00:02:20;1;00:02:10;00:02:16;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;3;Akt. Unt.
+3;00:02:20;00:02:30;1;00:02:24;00:02:29;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+4;00:02:30;00:02:40;1;00:02:29;00:02:35;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+5;00:02:40;00:02:50;1;00:02:39;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+5;00:02:50;00:03:00;2;;00:03:04;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+6;00:03:00;00:03:10;1;00:03:04;00:03:07;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+7;00:03:10;00:03:20;1;00:03:12;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+7;00:03:20;00:03:30;2;;00:03:33;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+8;00:03:30;00:03:40;1;00:03:36;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+8;00:03:40;00:03:50;2;;00:03:45;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+9;00:03:50;00:04:00;1;00:03:50;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+9;00:04:00;00:04:10;0;;;2;Studierende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+9;00:04:10;00:04:20;0;;;2;Studierende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+9;00:04:20;00:04:30;2;;00:04:23;2;Studierende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+;00:04:30;00:04:40;;;;0;Niemand;0;;0;;0;
+;00:04:40;00:04:50;;;;0;Niemand;0;;0;;0;
+;00:04:50;00:05:00;;;;0;Niemand;0;;0;;0;
+;00:05:00;00:05:10;;;;0;Niemand;0;;0;;0;
+;00:05:10;00:05:20;;;;0;Niemand;0;;0;;0;
+;00:05:20;00:05:30;;;;0;Niemand;0;;0;;0;
+;00:05:30;00:05:40;;;;0;Niemand;0;;0;;0;
+;00:05:40;00:05:50;;;;0;Niemand;0;;0;;0;
+10;00:05:50;00:06:00;1;00:05:58;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+11;00:06:00;00:06:10;1;;00:06:03;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+12;00:06:10;00:06:20;1;00:06:12;;2;Studierende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+12;00:06:20;00:06:30;2;;00:06:23;2;Studierende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+;00:06:30;00:06:40;;;;0;Niemand;0;;0;;0;
+;00:06:40;00:06:50;;;;0;Niemand;0;;0;;0;
+13;00:06:50;00:07:00;1;00:06:52;00:06:54;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+;00:07:00;00:07:10;;;;0;Niemand;0;;0;;0;
+14;00:07:10;00:07:20;1;00:07:11;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:07:20;00:07:30;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:07:30;00:07:40;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:07:40;00:07:50;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:07:50;00:08:00;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:08:00;00:08:10;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:08:10;00:08:20;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:08:20;00:08:30;0;;;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+14;00:08:30;00:08:40;2;;00:08:37;1;Lernende;2;Lehrkraft (einzel);5;Organisationsebene;7;Instr.
+15;00:08:40;00:08:50;1;00:08:37;00:08:48;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+16;00:08:50;00:09:00;1;00:08:55;00:09:00;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+17;00:09:00;00:09:10;1;00:09:06;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+17;00:09:10;00:09:20;2;;00:09:19;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+;00:09:20;00:09:30;;;;0;Niemand;0;;0;;0;
+;00:09:30;00:09:40;;;;0;Niemand;0;;0;;0;
+;00:09:40;00:09:50;;;;0;Niemand;0;;0;;0;
+;00:09:50;00:10:00;;;;0;Niemand;0;;0;;0;
+18;00:10:00;00:10:10;1;00:10:09;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+18;00:10:10;00:10:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+18;00:10:20;00:10:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+18;00:10:30;00:10:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+18;00:10:40;00:10:50;2;;00:10:48;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+;00:10:50;00:11:00;;;;0;Niemand;0;;0;;0;
+;00:11:00;00:11:10;;;;0;Niemand;0;;0;;0;
+19;00:11:10;00:11:20;1;00:11:14;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+19;00:11:20;00:11:30;2;;00:11:23;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+;00:11:30;00:11:40;;;;0;Niemand;0;;0;;0;
+;00:11:40;00:11:50;;;;0;Niemand;0;;0;;0;
+20;00:11:50;00:12:00;1;00:11:50;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+20;00:12:00;00:12:10;0;;;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+20;00:12:10;00:12:20;2;;00:12:13;2;Studierende;1;Lehrkraft (Gruppe);5;Organisationsebene;7;Instr.
+;00:12:20;00:12:30;;;;0;Niemand;0;;0;;0;
+;00:12:30;00:12:40;;;;0;Niemand;0;;0;;0;
+;00:12:40;00:12:50;;;;0;Niemand;0;;0;;0;
+;00:12:50;00:13:00;;;;0;Niemand;0;;0;;0;
+;00:13:00;00:13:10;;;;0;Niemand;0;;0;;0;
+21;00:13:10;00:13:20;1;00:13:10;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+21;00:13:20;00:13:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+21;00:13:30;00:13:40;2;;00:13:38;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+22;00:13:40;00:13:50;1;00:13:38;00:13:43;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;3;Akt. Unt.
+;00:13:50;00:14:00;;;;0;Niemand;0;;0;;0;
+;00:14:00;00:14:10;;;;0;Niemand;0;;0;;0;
+;00:14:10;00:14:20;;;;0;Niemand;0;;0;;0;
+;00:14:20;00:14:30;;;;0;Niemand;0;;0;;0;
+23;00:14:30;00:14:40;1;00:14:36;;3;Unklar;2;Lehrkraft (einzel);100;Sonstiges;100;Sonstiges
+23;00:14:40;00:14:50;2;;00:14:44;3;Unklar;2;Lehrkraft (einzel);100;Sonstiges;100;Sonstiges
+24;00:14:50;00:15:00;1;00:14:47;00:14:56;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;3;Akt. Unt.
+25;00:15:00;00:15:10;1;00:15:04;00:15:06;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+26;00:15:10;00:15:20;1;00:15:17;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:15:20;00:15:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:15:30;00:15:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:15:40;00:15:50;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:15:50;00:16:00;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:16:00;00:16:10;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:16:10;00:16:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:16:20;00:16:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:16:30;00:16:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+26;00:16:40;00:16:50;2;;00:16:55;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+27;00:16:50;00:17:00;1;00:16:55;00:16:58;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+;00:17:00;00:17:10;;;;0;Niemand;0;;0;;0;
+;00:17:10;00:17:20;;;;0;Niemand;0;;0;;0;
+;00:17:20;00:17:30;;;;0;Niemand;0;;0;;0;
+;00:17:30;00:17:40;;;;0;Niemand;0;;0;;0;
+;00:17:40;00:17:50;;;;0;Niemand;0;;0;;0;
+;00:17:50;00:18:00;;;;0;Niemand;0;;0;;0;
+;00:18:00;00:18:10;;;;0;Niemand;0;;0;;0;
+;00:18:10;00:18:20;;;;0;Niemand;0;;0;;0;
+;00:18:20;00:18:30;;;;0;Niemand;0;;0;;0;
+;00:18:30;00:18:40;;;;0;Niemand;0;;0;;0;
+;00:18:40;00:18:50;;;;0;Niemand;0;;0;;0;
+;00:18:50;00:19:00;;;;0;Niemand;0;;0;;0;
+;00:19:00;00:19:10;;;;0;Niemand;0;;0;;0;
+28;00:19:10;00:19:20;1;00:19:14;00:19:15;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+;00:19:20;00:19:30;;;;0;Niemand;0;;0;;0;
+;00:19:30;00:19:40;;;;0;Niemand;0;;0;;0;
+;00:19:40;00:19:50;;;;0;Niemand;0;;0;;0;
+29;00:19:50;00:20:00;1;00:19:59;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+29;00:20:00;00:20:10;0;;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+29;00:20:10;00:20:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+29;00:20:20;00:20:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+29;00:20:30;00:20:40;2;;00:20:31;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+;00:20:40;00:20:50;;;;0;Niemand;0;;0;;0;
+;00:20:50;00:21:00;;;;0;Niemand;0;;0;;0;
+;00:21:00;00:21:10;;;;0;Niemand;0;;0;;0;
+;00:21:10;00:21:20;;;;0;Niemand;0;;0;;0;
+;00:21:20;00:21:30;;;;0;Niemand;0;;0;;0;
+;00:21:30;00:21:40;;;;0;Niemand;0;;0;;0;
+;00:21:40;00:21:50;;;;0;Niemand;0;;0;;0;
+;00:21:50;00:22:00;;;;0;Niemand;0;;0;;0;
+;00:22:00;00:22:10;;;;0;Niemand;0;;0;;0;
+;00:22:10;00:22:20;;;;0;Niemand;0;;0;;0;
+30;00:22:20;00:22:30;1;00:22:24;00:22:28;2;Studierende;2;Lehrkraft (einzel);1;Inhaltsebene;100;Sonstiges
+31;00:22:30;00:22:40;1;00:22:30;00:22:37;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+32;00:22:40;00:22:50;1;00:22:38;00:22:52;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+33;00:22:50;00:23:00;1;00:22:52;00:23:00;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+;00:23:00;00:23:10;;;;0;Niemand;0;;0;;0;
+;00:23:10;00:23:20;;;;0;Niemand;0;;0;;0;
+;00:23:20;00:23:30;;;;0;Niemand;0;;0;;0;
+;00:23:30;00:23:40;;;;0;Niemand;0;;0;;0;
+34;00:23:40;00:23:50;1;00:23:47;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+34;00:23:50;00:24:00;2;;00:23:52;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+35;00:24:00;00:24:10;1;00:24:00;00:24:05;2;Studierende;2;Lehrkraft (einzel);1;Inhaltsebene;1;Eval.
+;00:24:10;00:24:20;;;;0;Niemand;0;;0;;0;
+;00:24:20;00:24:30;;;;0;Niemand;0;;0;;0;
+;00:24:30;00:24:40;;;;0;Niemand;0;;0;;0;
+;00:24:40;00:24:50;;;;0;Niemand;0;;0;;0;
+;00:24:50;00:25:00;;;;0;Niemand;0;;0;;0;
+;00:25:00;00:25:10;;;;0;Niemand;0;;0;;0;
+;00:25:10;00:25:20;;;;0;Niemand;0;;0;;0;
+36;00:25:20;00:25:30;1;00:25:25;;2;Studierende;2;Lehrkraft (einzel);1;Inhaltsebene;2;Dir. Unt.
+36;00:25:30;00:25:40;2;;00:25:32;2;Studierende;2;Lehrkraft (einzel);1;Inhaltsebene;2;Dir. Unt.
+37;00:25:40;00:25:50;1;00:25:44;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:25:50;00:26:00;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:26:00;00:26:10;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:26:10;00:26:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:26:20;00:26:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:26:30;00:26:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:26:40;00:26:50;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+37;00:26:50;00:27:00;2;;00:26:54;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+;00:27:00;00:27:10;;;;0;Niemand;0;;0;;0;
+;00:27:10;00:27:20;;;;0;Niemand;0;;0;;0;
+;00:27:20;00:27:30;;;;0;Niemand;0;;0;;0;
+;00:27:30;00:27:40;;;;0;Niemand;0;;0;;0;
+38;00:27:40;00:27:50;1;00:27:49;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+38;00:27:50;00:28:00;2;;00:27:52;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+39;00:28:00;00:28:10;1;00:28:02;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+39;00:28:10;00:28:20;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+39;00:28:20;00:28:30;2;;00:28:29;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+;00:28:30;00:28:40;;;;0;Niemand;0;;0;;0;
+40;00:28:40;00:28:50;1;00:28:43;00:28:50;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+;00:28:50;00:29:00;;;;0;Niemand;0;;0;;0;
+41;00:29:00;00:29:10;1;00:29:01;00:29:10;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+;00:29:10;00:29:20;;;;0;Niemand;0;;0;;0;
+42;00:29:20;00:29:30;1;00:29:20;00:29:32;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+43;00:29:30;00:29:40;1;00:29:32;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+43;00:29:40;00:29:50;2;;00:29:49;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;2;Dir. Unt.
+;00:29:50;00:30:00;;;;0;Niemand;0;;0;;0;
+;00:30:00;00:30:10;;;;0;Niemand;0;;0;;0;
+;00:30:10;00:30:20;;;;0;Niemand;0;;0;;0;
+;00:30:20;00:30:30;;;;0;Niemand;0;;0;;0;
+;00:30:30;00:30:40;;;;0;Niemand;0;;0;;0;
+44;00:30:40;00:30:50;1;00:30:49;00:30:53;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+45;00:30:50;00:31:00;1;00:30:57;00:30:58;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;1;Eval.
+;00:31:00;00:31:10;;;;0;Niemand;0;;0;;0;
+;00:31:10;00:31:20;;;;0;Niemand;0;;0;;0;
+;00:31:20;00:31:30;;;;0;Niemand;0;;0;;0;
+;00:31:30;00:31:40;;;;0;Niemand;0;;0;;0;
+;00:31:40;00:31:50;;;;0;Niemand;0;;0;;0;
+;00:31:50;00:32:00;;;;0;Niemand;0;;0;;0;
+;00:32:00;00:32:10;;;;0;Niemand;0;;0;;0;
+46;00:32:10;00:32:20;1;00:32:12;00:32:17;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;3;Akt. Unt.
+;00:32:20;00:32:30;;;;0;Niemand;0;;0;;0;
+47;00:32:30;00:32:40;1;00:32:39;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+47;00:32:40;00:32:50;2;;00:32:46;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;2;Dir. Unt.
+48;00:32:50;00:33:00;1;00:32:53;00:32:56;2;Studierende;1;Lehrkraft (Gruppe);100;Sonstiges;100;Sonstiges
+;00:33:00;00:33:10;;;;0;Niemand;0;;0;;0;
+;00:33:10;00:33:20;;;;0;Niemand;0;;0;;0;
+49;00:33:20;00:33:30;1;00:33:20;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+49;00:33:30;00:33:40;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+49;00:33:40;00:33:50;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+49;00:33:50;00:34:00;0;;;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+49;00:34:00;00:34:10;2;;00:34:04;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;4;Erkl. m Lös.
+;00:34:10;00:34:20;;;;0;Niemand;0;;0;;0;
+;00:34:20;00:34:30;;;;0;Niemand;0;;0;;0;
+;00:34:30;00:34:40;;;;0;Niemand;0;;0;;0;
+;00:34:40;00:34:50;;;;0;Niemand;0;;0;;0;
+;00:34:50;00:35:00;;;;0;Niemand;0;;0;;0;
+;00:35:00;00:35:10;;;;0;Niemand;0;;0;;0;
+50;00:35:10;00:35:20;1;00:35:12;00:35:17;2;Studierende;1;Lehrkraft (Gruppe);6;Instruktionsebene;7;Instr.
+;00:35:20;00:35:30;;;;0;Niemand;0;;0;;0;
+;00:35:30;00:35:40;;;;0;Niemand;0;;0;;0;
+;00:35:40;00:35:50;;;;0;Niemand;0;;0;;0;
+;00:35:50;00:36:00;;;;0;Niemand;0;;0;;0;
+;00:36:00;00:36:10;;;;0;Niemand;0;;0;;0;
+;00:36:10;00:36:20;;;;0;Niemand;0;;0;;0;
+;00:36:20;00:36:30;;;;0;Niemand;0;;0;;0;
+;00:36:30;00:36:40;;;;0;Niemand;0;;0;;0;
+51;00:36:40;00:36:50;1;00:36:40;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;1;Eval.
+51;00:36:50;00:37:00;2;;00:36:55;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;1;Eval.
+52;00:37:00;00:37:10;1;00:37:03;00:37:06;2;Studierende;1;Lehrkraft (Gruppe);1;Inhaltsebene;3;Akt. Unt.
+53;00:37:10;00:37:20;1;00:37:13;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;1;Eval.
+53;00:37:20;00:37:30;0;;;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;1;Eval.
+53;00:37:30;00:37:40;2;;00:37:32;2;Studierende;1;Lehrkraft (Gruppe);3;Metakognitions- / Selbstregulatiosebene;1;Eval.
